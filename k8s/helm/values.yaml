@@ -1,0 +1,25 @@
+replicaCount: 1
+
+applicationName: Bootcamp.API
+
+image:
+  repository: alexanderoi/bootcamp-api
+  tag: "1.1"
+  pullPolicy: IfNotPresent
+
+app:
+  containerPort: 8080
+  env:
+    aspnetcoreEnvironment: Development
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 8080
+
+postgres:
+  host: postgres-svc
+  port: 5432
+  database: bootcamp
+  username: postgres
+  password: "123456" # Para demo local. En equipos reales, no commitear.

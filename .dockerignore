@@ -1,0 +1,38 @@
+# Entornos y configuraciones
+*/.classpath
+*/.dockerignore
+*/.env
+*/.git
+*/.gitignore
+*/.project
+*/.settings
+*/.toolstarget
+*/.vs
+*/.vscode
+*/.vscode/*
+*/.proj.user
+*/.dbmdl
+*/.jfm
+*/azds.yaml
+
+# Carpetas de build y dependencias
+*/bin
+*/bin/*
+**/obj
+**/obj/*
+*/charts
+*/docker-compose
+*/docker-compose/*
+*/node_modules
+*/node_modules/*
+
+# Logs y temporales
+*/npm-debug.log
+**/*.log
+**/*.tmp
+
+# Documentacion y otros
+LICENSE
+README.md
+LICENSE
+README*
